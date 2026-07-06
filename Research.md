@@ -11,6 +11,7 @@ layout: page
 ![](/assets/Research_Canyons_2.jpg)
 
 ### Relevant publications
+* Richard Muñoz, Gonzalo S. Saldías, Marcus Sobarzo, and Manuel Castillo. (2026). Coastal trapped wave and tidal modulation of cross-shore circulation and subsurface cooling at the head of the Biobio Canyon. Ocean Dynamics, doi: 10.1007/s10236-026-01827-2.
 * Marcus Sobarzo, Piero Mardones, Gonzalo S. Saldías. (2026). Baroclinic semidiurnal tidal currents over the head of the Biobio Canyon, central Chile. Journal of Marine Science and Engineering, doi:10.3390/jmse14090811.
 * Pedro A. Figueroa, Gonzalo S. Saldías, Susan E. Allen. (2025). The influence of a submarine canyon on the wind-driven downwelling circulation over the continental shelf. Ocean Science, doi:10.5194/os-21-643-2025.
 * Macarena Díaz-Astudillo, Manuel Castillo, Pedro A. Figueroa, Leonardo R. Castro, Ramiro Riquelme-Bugueño, Iván Pérez-Santos, Oscar Pizarro, and Gonzalo S. Saldías. (2025). Cross-canyon variability in zooplankton backscattering strength in a river-influenced upwelling area. Ocean Science, doi:10.5194/os-21-1833-2025.
