@@ -4,7 +4,7 @@ layout: page
 ---
 For a full list of publications, see [CV](CV.pdf)
 
-* Richard Muñoz, Gonzalo S. Saldías, Marcus Sobarzo, and Manuel Castillo. (2026). Coastal trapped wave and tidal modulation of cross-shore circulation and subsurface cooling at the head of the Biobio Canyon. Ocean Dynamics, doi: 10.1007/s10236-026-01827-2.
+* Richard Muñoz, Gonzalo S. Saldías, Marcus Sobarzo, and Manuel Castillo. (2026). Coastal trapped wave and tidal modulation of cross-shore circulation and subsurface cooling at the head of the Biobio Canyon. Ocean Dynamics, doi:10.1007/s10236-026-01827-2.
 
 * Gonzalo S. Saldías, Richard Muñoz, Alexander Galán, Roberto Aedo-García, Carlos Lara, and Fabián J. Tapia. (2026). Revisiting satellite chlorophyll–a retrievals in the river-influenced coastal
 upwelling area oﬀ central-southern Chile. Oceans, accepted.
