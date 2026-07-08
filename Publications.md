@@ -6,8 +6,12 @@ For a full list of publications, see [CV](CV.pdf)
 
 * Richard Muñoz, Gonzalo S. Saldías, Marcus Sobarzo, and Manuel Castillo. (2026). Coastal trapped wave and tidal modulation of cross-shore circulation and subsurface cooling at the head of the Biobio Canyon. Ocean Dynamics, doi:10.1007/s10236-026-01827-2.
 
+* Barbara Riquelme-Muñoz, Macarena Díaz-Astudillo, Gonzalo S. Saldías, Leonardo Castro, and Ramiro Riquelme-Bugueño. (2026). [Variability in hydrography and zooplankton community during a diurnal cycle in the Biobio Canyon, central Chile](https://academic.oup.com/plankt/article-abstract/48/4/fbag042/8722423?redirectedFrom=fulltext). Journal of Plankton Research, doi:10.1093/plankt/fbag042.
+
 * Gonzalo S. Saldías, Richard Muñoz, Alexander Galán, Roberto Aedo-García, Carlos Lara, and Fabián J. Tapia. (2026). Revisiting satellite chlorophyll–a retrievals in the river-influenced coastal
 upwelling area oﬀ central-southern Chile. Oceans, accepted.
+
+* Marcus Sobarzo, Piero Mardones, and Gonzalo S. Saldías. (2026). [Baroclinic semidiurnal tidal currents over the head of the Biobio Canyon, central Chile](https://www.mdpi.com/2077-1312/14/9/811). Journal of Marine Science and Engineering, doi:10.3390/jmse14090811.
 
 * Francesca V. Search, Odette A. Vergara, Fabián J. Tapia, Sergio A. Navarrete, Pedro A. Figueroa, Loretto Contreras-Porcia, and Gonzalo S. Saldías. (2026). [Circulation and hydrographic conditions in an upwelling-influenced bay of central Chile.](https://www.sciencedirect.com/science/article/abs/pii/S0924796326000187). Journal of Marine Systems, doi:10.1016/j.jmarsys.2026.104196.
 
