@@ -4,9 +4,11 @@ layout: page
 ---
 
 ## Research experience and academic employment
-2026 – present: Editor, Journal of Geophysical Research: Oceans.
+2026 – present: Editor, Journal of Geophysical Research: Oceans (AGU).
 
-2026: Guest editor, Continental Shelf Research, Special Issue Latin American Coastal Studies on Physical Processes.
+2026 – present: Associate Editor, Earth Systems and Environment (Springer).
+
+2026 - 2027: Guest editor, Continental Shelf Research (Elsevier), Special Issue Latin American Coastal Studies on Physical Processes.
 
 2018 – present: Assistant Professor, Department of Physics, Faculty of Sciences, University of Bio-Bio, Concepción, Chile.
 
